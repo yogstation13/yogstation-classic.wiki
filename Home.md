@@ -11,7 +11,7 @@ If you are not already in our coder chat - *BUG US ABOUT IT*! You need to be the
 
 ## Reporting
 
-If someone reports a bug in game or on the forum, report it in the [issues tracker](https://gitlab.com/Alek2ander/yogstation/issues). That way we can all see what is happening.
+If someone reports a bug in game or on the forum, report it in the [issues tracker](https://github.com/yogstation13/yogstation/issues). That way we can all see what is happening.
 
 ## Working with our code
 
@@ -23,5 +23,5 @@ Developers working on the repository need to work through this step by step when
 4. Make your code changes and test
 5. Commit your changes
 6. Push your changes to the remote (server)
-7. Create a [Merge Request](https://gitlab.com/Alek2ander/yogstation/merge_requests)... The request should be from "your-new-branch" branch with the target "dev" branch.
+7. Create a Pull Request... The request should be from "your-new-branch" branch with the target "dev" branch.
 8. Your change will be tested and merged onto the dev branch. When a merge is made a council member or head coder will update the dev branch onto the master branch and it will be updated onto the live server. For the most part, you do not need to care about the master branch.
