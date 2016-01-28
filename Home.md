@@ -23,5 +23,5 @@ Developers working on the repository need to work through this step by step when
 4. Make your code changes and test
 5. Commit your changes
 6. Push your changes to the remote (server)
-7. Create a Pull Request... The request should be from "your-new-branch" branch with the target "dev" branch.
+7. Create a Pull Request... The request should be comparing "your-new-branch" branch with the target "dev" base branch.
 8. Your change will be tested and merged onto the dev branch. When a merge is made a council member or head coder will update the dev branch onto the master branch and it will be updated onto the live server. For the most part, you do not need to care about the master branch.
