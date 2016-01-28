@@ -17,11 +17,11 @@ If someone reports a bug in game or on the forum, report it in the [issues track
 
 Developers working on the repository need to work through this step by step when adding new features or bugfixes.
 
-1. Checkout "dev" branch
-2. Pull latest changes from git
-3. Create a new branch (should be reasonably named, like feature-new-hat or fix-medical-pies)
-4. Make your code changes and test
-5. Commit your changes
-6. Push your changes to the remote (server)
+1. Fork our repository
+2. Checkout "dev" branch
+3. Pull latest changes from git
+4. Create a new branch (should be reasonably named, like feature-new-hat or fix-medical-pies)
+5. Make your code changes and test
+6. Commit your changes
 7. Create a Pull Request... The request should be comparing "your-new-branch" branch with the target "dev" base branch.
 8. Your change will be tested and merged onto the dev branch. When a merge is made a council member or head coder will update the dev branch onto the master branch and it will be updated onto the live server. For the most part, you do not need to care about the master branch.
